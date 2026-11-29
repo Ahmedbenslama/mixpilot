@@ -1,0 +1,26 @@
+{
+  "name": "mixpilot-chrome-extension",
+  "version": "0.4.0",
+  "private": true,
+  "description": "MixPilot: independent speech and music control for YouTube (Chrome MV3 extension).",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "watch": "node scripts/build.mjs --watch",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "check": "npm run typecheck && npm test && npm run build",
+    "test:e2e": "npm run build && node tests/e2e/extension.e2e.mjs",
+    "test:e2e:separation": "npm run build && node tests/e2e/separation.e2e.mjs",
+    "bench:harness": "npm run build && node bench/web/run-harness.mjs"
+  },
+  "dependencies": {
+    "onnxruntime-web": "1.31.1"
+  },
+  "devDependencies": {
+    "@types/chrome": "0.3.7",
+    "esbuild": "0.28.2",
+    "typescript": "~5.9.3",
+    "vitest": "5.1.1"
+  }
+}

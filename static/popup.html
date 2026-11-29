@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <title>MixPilot</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main class="app-shell">
+      <header class="topbar">
+        <div class="brand-lockup">
+          <div class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+          <div>
+            <div class="brand-name">mixpilot<span>.</span></div>
+            <div class="brand-subtitle">YOUR VIDEO. YOUR MIX.</div>
+          </div>
+        </div>
+        <div class="status-pill" id="status-pill"><span class="status-dot"></span><span id="status-text">Inactive</span></div>
+      </header>
+
+      <section class="hero">
+        <div class="eyebrow">YOUTUBE AUDIO</div>
+        <h1>Hear it<br /><span>your way.</span></h1>
+        <p>Take control of the sound without changing the video.</p>
+        <button id="toggle-button" class="primary-button" type="button">
+          <span class="button-icon" id="button-icon">▶</span>
+          <span id="button-label">Enable MixPilot</span>
+        </button>
+        <div class="message" id="message" role="status" aria-live="polite">Open a YouTube video to get started.</div>
+      </section>
+
+      <section class="control-card" aria-labelledby="master-heading">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">OUTPUT</div>
+            <h2 id="master-heading">Master volume</h2>
+          </div>
+          <div class="value-badge" id="master-value">100%</div>
+        </div>
+        <input id="master-slider" class="range-input" type="range" min="0" max="200" step="1" value="100" aria-label="Master volume" />
+        <div class="range-labels"><span>Mute</span><span>Original</span><span>Boost</span></div>
+        <p class="hint">A protected output stage helps control peaks when boosting audio.</p>
+      </section>
+
+      <section class="control-card" aria-labelledby="stems-heading">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow">AI STEMS · ON-DEVICE</div>
+            <h2 id="stems-heading">Speech &amp; music</h2>
+          </div>
+          <div class="value-badge" id="sep-status">Off</div>
+        </div>
+        <label class="stem-label" for="speech-slider"><span>Speech</span><output id="speech-value">100%</output></label>
+        <input id="speech-slider" class="range-input" type="range" min="0" max="200" step="1" value="100" />
+        <label class="stem-label" for="music-slider"><span>Music &amp; other sounds</span><output id="music-value">100%</output></label>
+        <input id="music-slider" class="range-input" type="range" min="0" max="200" step="1" value="100" />
+        <button id="ab-button" class="secondary-button" type="button" aria-pressed="false">Hear original (A/B)</button>
+        <p class="hint" id="sep-detail">Speech is separated by a neural network running locally (DeepFilterNet3). "Music" is everything the model did not classify as speech.</p>
+      </section>
+
+      <footer class="footer">
+        <span>MixPilot 0.3.0 · interim UI</span>
+        <span>Audio stays in this tab</span>
+      </footer>
+    </main>
+    <script type="module" src="popup.js"></script>
+  </body>
+</html>
