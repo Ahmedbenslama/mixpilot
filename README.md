@@ -1,7 +1,5 @@
 # MixPilot
 
-**Your video. Your mix.**
-
 MixPilot is a Chrome extension for taking control of speech and background sound in YouTube videos.
 
 > **Current status (v0.4.0):**
@@ -19,9 +17,8 @@ The product should go beyond a simple speech-isolation toggle. Its core interact
 - **Music:** independently raise, lower, or mute the soundtrack.
 - **Identify music:** recognize a user-selected excerpt from the isolated music stem and show track metadata and links.
 
-The full product spec and Claude Code build instructions are in:
+The full product spec is in:
 
-- [`CLAUDE_PROMPT.md`](./CLAUDE_PROMPT.md) — copy this into Claude Code as the implementation brief.
 - [`docs/PRODUCT_SPEC.md`](./docs/PRODUCT_SPEC.md) — product scope and acceptance criteria.
 - [`docs/ARCHITECTURE.md`](./docs/ARCHITECTURE.md) — Chrome audio-capture and processing architecture.
 - [`docs/COMPETITOR_RESEARCH.md`](./docs/COMPETITOR_RESEARCH.md) — initial market comparison and differentiation.
